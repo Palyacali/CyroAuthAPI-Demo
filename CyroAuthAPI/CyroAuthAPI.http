@@ -1,0 +1,6 @@
+@CyroAuthAPI_HostAddress = http://localhost:5241
+
+GET {{CyroAuthAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
